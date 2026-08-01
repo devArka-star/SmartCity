@@ -1,0 +1,61 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("../images/ADAS-25-1-2.jpg") center / cover no-repeat;
+    text-align: center;
+    
+  }
+  .title h2 {
+    font-size: 40px;
+    color: #2d322d;
+    margin-top: 80px;
+    -webkit-text-stroke: 1px #eae8ee;
+
+  }
+  
+  .table-container {
+    width: 80%;
+    margin: 0 auto;
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-top: 120px;
+
+  }
+  
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+    
+  }
+  
+  th {
+    border: 1px solid #2d322d;
+    padding: 10px;
+    text-align: left;
+  }
+  td {
+    border: 1px solid #189426;
+    padding: 10px;
+    text-align: left;
+
+  }
+  
+  
+
+  th {
+    background-color: #313830;
+  }
+  
+  
+  a {
+    text-decoration: none;
+    color: #f5f7f9;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+  }

@@ -1,0 +1,295 @@
+*{
+    margin: 0;
+   padding: 0;
+   font-family:sans-serif;
+   } 
+
+   .banner {
+   
+   width: 100%;
+   
+   height: 80vh;
+   
+   background-image:url("../images/The-World-Website-Cleanest-City-Surat-Landscape.webp");
+   
+   background-size: cover;
+   
+      background-position: center;
+
+    }
+
+    .navbar{
+
+       width: 85%;
+       
+       margin: auto;
+       
+       padding: 35px 0;
+         
+       display: flex;
+       
+       align-items: center;
+       
+       justify-content: space-between;
+       
+    }
+       
+   .logo{
+       
+       width: 120px; 
+       cursor: pointer;
+   }
+         .navbar ul li
+         {
+
+       list-style: none;
+
+       display: inline-block;
+
+       margin: 0 20px;
+       position: relative;
+
+        }
+        .navbar ul li a {
+           
+           text-decoration: none;
+           
+           color: #fff;
+           
+           text-transform: uppercase;
+           
+       }
+           
+            .navbar ul li::after{
+           
+           content: '';
+           
+           height: 3px;
+           
+           width: 0;
+           
+           background: #e7edec;
+           
+           position: absolute;
+           
+           left: 0;
+           
+           bottom: -10px;
+           
+           
+           transition: 0.5s;
+           
+            } 
+           
+            .navbar ul li:hover::after{
+           
+            width: 100%;
+           
+           
+       }
+       .navbar ul{
+       margin-right: -45%;
+   }
+           
+        .btn{
+           padding: 8px 22px;
+           background: #95cee5;
+           color: var(--bg-color);
+           border-radius: 5rem;
+           text-decoration: none;
+           margin-right: -50px;
+           
+       }
+       .btn:hover { 
+           background: #3492fd;
+           box-shadow: 1px 1px 10px 4px #2c834b;
+
+       }  
+       
+       
+
+       
+    .wrapper{
+        font-family: 'raleway';
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background: #fafafa;
+    }
+    .wrapper h1{
+        font-size: 3rem;
+        margin: 25px 0;
+        text-align: center;
+        font-weight: 600;
+        
+    }
+    .wrapper h6{
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        
+    }
+      
+       .body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .container-box {
+        display: flex;
+        column-gap: 20%;
+        margin: 20px;
+        border-radius: 5px;
+        margin: 50px 10px;
+        width: 1000px;
+        row-gap: 30px;;
+      }
+      
+      .waste-disposal {
+        text-align: center;
+        
+        padding: 20px;
+      }
+      .waste-recycle{
+        text-align: center;
+        
+        padding: 20px;
+      }
+      
+      .waste-disposal img {
+        width: 200px;
+        height: auto;
+        margin-bottom: 10px;
+      }
+      .waste-recycle img{
+        width: 200px;
+        height: 200px;
+        margin-bottom: 10px;
+      }
+      
+      .content-box{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        width: 1500px;
+        margin-top: 20px;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    .card{
+        min-height: 220px;
+        width: 320px;
+        padding: 30px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+  
+        background: #fff;
+        margin: 20px 10px;
+        box-shadow: 0px 15px 20px rgba(0,0,0,0.2);
+        transition: 0.3s;
+    }
+    .card i{
+        margin: 20px;
+        color: #2e7e1a;
+    }
+    .card h2{
+        margin-bottom: 12px;
+        font-weight: 400;
+        text-align: center;
+    }
+    .card p{
+        color: #6c757d;
+        text-align: center;
+    }
+     
+
+      
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+   max-width: 1170px;
+   margin: auto;
+}
+.row{
+   display: flex;
+   flex-wrap: wrap;
+}
+
+ul{
+   list-style: none;
+}
+.footer{
+   background-color: #24262b;
+   padding: 70px 0;
+}
+.footer-col{
+   width: 25%;
+   padding: 0 15px;
+}
+.footer-col h4{
+
+   font-size: 18px;
+   color: #ffffff;
+   text-transform: capitalize;
+   margin-bottom: 30px;
+   font-weight: 500;
+   position: relative;
+}
+.footer-col h4::before{
+   content: '';
+   position: absolute;
+   left: 0;
+   bottom: -10px;
+   background-color: #e91e63;
+   height: 2px;
+   box-sizing: border-box;
+   width: 50px;
+}
+.footer-col ul li:not(:last-child){
+   margin-bottom: 10px;
+}
+
+.footer-col ul li a{
+   font-size: 16px;
+   text-transform: capitalize;
+   color: #ffffff;
+   text-decoration: none;
+   font-weight: 300;
+   color: #bbbbbb;
+   display: block;
+   transition: all 0.3s ease;
+
+}
+.footer-col ul li a:hover{
+   color: #ffffff;
+   padding-left: 8px;
+}
+.footer-col .social-links a{
+   display: inline-block;
+   height: 30px;
+   width: 30px;
+   background-color: rgba(255,255,255,0.2);
+   margin: 0 10px 10px 0;
+   text-align: center;
+   line-height: 40px;
+   border-radius: 50%;
+   color: #ffffff;
+   transition: all 0.5s ease;
+   padding: -7px;
+}
+.footer-col .social-link a:hover{
+   color: #24262b;
+   background-color: #ffffff;
+
+
+}
+

@@ -1,0 +1,7 @@
+/build/
+/nbproject/
+.vscode/
+*.class
+
+
+web/images/video.mp4

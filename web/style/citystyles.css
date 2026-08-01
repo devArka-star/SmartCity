@@ -1,0 +1,395 @@
+*{
+    margin: 0;
+   padding: 0;
+   font-family:sans-serif;
+   } 
+
+   .banner {
+   
+   width: 100%;
+   
+   height: 80vh;
+   
+   background-image:url("../images/wp4631451.jpg");
+   
+   background-size: cover;
+   
+      background-position: center;
+
+    }
+
+    .navbar{
+
+       width: 85%;
+       
+       margin: auto;
+       
+       padding: 35px 0;
+         
+       display: flex;
+       
+       align-items: center;
+       
+       justify-content: space-between;
+       
+    }
+       
+   .logo{
+       
+       width: 120px; 
+       cursor: pointer;
+   }
+         .navbar ul li
+         {
+
+       list-style: none;
+
+       display: inline-block;
+
+       margin: 0 20px;
+       position: relative;
+
+        }
+        
+        .navbar ul li a {
+           
+           text-decoration: none;
+           
+           color: #fff;
+           
+           text-transform: uppercase;
+           
+       }
+           
+            .navbar ul li::after{
+           
+           content: '';
+           
+           height: 3px;
+           
+           width: 0;
+           
+           background: #e7edec;
+           
+           position: absolute;
+           
+           left: 0;
+           
+           bottom: -10px;
+           
+           
+           transition: 0.5s;
+           
+            } 
+           
+            .navbar ul li:hover::after{
+           
+            width: 100%;
+           
+           
+       }
+       .navbar h1{
+
+           font-size: 70px;
+       
+           margin-top: 80px;
+           width: 50%;
+           position: relative;
+           top: 50%;
+           transform: translatey(-50%);
+           color: #ede3e3;
+           }
+           
+            .navbar ul{
+       margin-right: -45%;
+   }
+           
+        .btn{
+           padding: 8px 22px;
+           background: #95cee5;
+           color: var(--bg-color);
+           border-radius: 5rem;
+           text-decoration: none;
+           margin-right: -50px;
+           
+       }
+       .btn:hover { 
+           background: #3492fd;
+           box-shadow: 1px 1px 10px 4px #2c834b;
+
+       }
+
+.content {
+
+width: 100%;
+position: absolute;
+top: 77%;
+transform: translateY(-50%);
+
+text-align: center;
+text-shadow: #fff;
+color: #ffffff;
+}
+.content h1{
+
+   font-size: 70px;
+
+   margin-top: 80px;
+  }
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    font-family: 'raleway';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #fafafa;
+}
+.wrapper h1{
+    font-size: 3em;
+    margin: 25px 0;
+    text-align: center;
+    font-weight: 600;
+    
+}
+.wrapper h6{
+    align-items: center;
+    justify-content: center;
+}
+.content-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 1000px;
+    margin-top: 30px;
+}
+.card{
+    min-height: 220px;
+    width: 320px;
+    padding: 30px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #fff;
+    margin: 10px 4px;
+    box-shadow: 0px 15px 20px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+.card .btn{
+    background-color: #8a24ff;
+    text-decoration: none;
+    border-radius: 50%;
+    padding: 8px 24px;
+    font-weight: 500;
+    
+}
+.card i{
+    margin: 20px;
+    color: #ff5724;
+}
+.card h2{
+    margin-bottom: 12px;
+    font-weight: 400;
+    text-align: center;
+}
+.card p{
+    color: #6c757d;
+    text-align: center;
+}
+
+.card:hover{
+
+}
+.card:hover i,
+.card:hover p{
+    color: #fff;
+}
+.card:hover h2{
+    font-weight: 600;
+    color: #f2f2f2;
+}
+.card:nth-child(1):hover{
+    background:linear-gradient(45deg,
+                                 rgba(255,28,8,0.8) 0%,
+                                  rgba(255,0,82,0.8)100%),
+                                  url(../images/road2.jpg);
+                                  
+   background-size: cover;                           
+}
+.card:nth-child(2):hover{
+    background:linear-gradient(45deg,
+                                 rgba(255,28,8,0.8) 0%,
+                                  rgba(255,0,82,0.8)100%),
+                                  url(../images/light.jpg);
+                                  
+   background-size: cover;                           
+}
+.card:nth-child(3):hover{
+    background:linear-gradient(45deg,
+                                 rgba(255,28,8,0.8) 0%,
+                                  rgba(255,0,82,0.8)100%),
+                                  url(../images/water.jpg);
+                                  
+   background-size: cover;                           
+}
+.card:nth-child(4):hover{
+    background:linear-gradient(45deg,
+                                 rgba(255,28,8,0.8) 0%,
+                                  rgba(255,0,82,0.8)100%),
+                                  url(../images/drain.jpg);
+                                  
+   background-size: cover;                           
+}
+.card:nth-child(5):hover{
+    background:linear-gradient(45deg,
+                                 rgba(255,28,8,0.8) 0%,
+                                  rgba(255,0,82,0.8)100%),
+                                  url(../images/hospital.jpg);
+                                  
+   background-size: cover;                           
+}
+.card:nth-child(6):hover{
+    background:linear-gradient(45deg,
+                                 rgba(255,28,8,0.8) 0%,
+                                  rgba(255,0,82,0.8)100%),
+                                  url(../images/Construction.jpg);
+                                  
+   background-size: cover;                           
+}
+
+
+
+
+
+.newsletter{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 3rem;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 5%;
+}
+.newsletter h2 {
+    font-size: 1.7rem;
+    padding-top: 5%;
+}
+.newsletter form{
+   
+ background: var(--bg-color);
+
+ box-shadow: var(--box-shadow);
+ padding: 6px 10px;
+ border-radius: 5rem;   
+ 
+}
+
+
+.newsletter form input{
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    
+}
+.newsletter #email-box {
+    width: 280px;
+    
+
+}
+.newsletter .btn{
+    padding: 12px 34px;
+    font-weight: 500;
+    text-transform: uppercase;
+    background-color:  rgba(255,28,8,0.8);
+    border-radius: 47%;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ .container{
+     max-width: 1170px;
+     margin: auto;
+ }
+ .row{
+     display: flex;
+     flex-wrap: wrap;
+ }
+ 
+ ul{
+     list-style: none;
+ }
+ .footer{
+     background-color: #24262b;
+     padding: 70px 0;
+ }
+ .footer-col{
+     width: 25%;
+     padding: 0 15px;
+ }
+ .footer-col h4{
+ 
+     font-size: 18px;
+     color: #ffffff;
+     text-transform: capitalize;
+     margin-bottom: 30px;
+     font-weight: 500;
+     position: relative;
+ }
+ .footer-col h4::before{
+     content: '';
+     position: absolute;
+     left: 0;
+     bottom: -10px;
+     background-color: #e91e63;
+     height: 2px;
+     box-sizing: border-box;
+     width: 50px;
+ }
+ .footer-col ul li:not(:last-child){
+     margin-bottom: 10px;
+ }
+ 
+ .footer-col ul li a{
+     font-size: 16px;
+     text-transform: capitalize;
+     color: #ffffff;
+     text-decoration: none;
+     font-weight: 300;
+     color: #bbbbbb;
+     display: block;
+     transition: all 0.3s ease;
+ 
+ }
+ .footer-col ul li a:hover{
+     color: #ffffff;
+     padding-left: 8px;
+ }
+ .footer-col .social-links a{
+     display: inline-block;
+     height: 30px;
+     width: 30px;
+     background-color: rgba(255,255,255,0.2);
+     margin: 0 10px 10px 0;
+     text-align: center;
+     line-height: 40px;
+     border-radius: 50%;
+     color: #ffffff;
+     transition: all 0.5s ease;
+    
+ }
+ .footer-col .social-link a:hover{
+     color: #24262b;
+     background-color: #ffffff;
+ 
+ 
+ }

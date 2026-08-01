@@ -1,0 +1,96 @@
+Bhola:
+loading
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Loading Div</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <style>
+    *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #16191E;
+}
+header{
+    background-color: #2A88E6;
+    color: #ffffff;
+    font-family: 'Poppins',sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    padding: 10px 0;
+}
+h3{
+    font-size: 50px;
+}
+h5{
+    font-size: 30px;
+}
+.img-container{
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(300px,1fr)
+    );
+    grid-gap: 30px;
+}
+img{
+    width: 100%;
+}
+.content{
+    display: none;
+}
+.loader{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-color: #16191e;
+    position: absolute;
+}
+.loader>div{
+    height: 100px;
+    width: 100px;
+    border: 15px solid #45474b;
+    border-top-color: #2a88e6;
+    position: absolute;
+    margin: auto;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 50%;
+    animation: spin 5s infinite linear;
+}
+@keyframes spin{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div></div>
+    </div>
+    <div class="content">
+        <header>
+            <h3> Loading </h3>
+            <h5>Please Wait few Seconds</h5>
+        </header>
+         <div class="img-container">
+         <img src="../images/guider1.jpg">
+         </div>
+   
+    </div>
+    <script>
+        $(window).on('load',function(){
+            $(".loader").fadeOut(1000);
+            $(".content").fadeIn(1000);
+        });
+    </script>
+</body>
+</html>

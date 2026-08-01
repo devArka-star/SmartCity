@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100%;
+            width: 100%;
+        }
+        header {
+            background-color: #007BFF;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #FFD700; /* Hover effect */
+        }
+        .content{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50vh;
+            overflow: hidden;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            height: 75%;
+            width: 33%;
+        }
+
+        footer {
+            background-color: #007BFF;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            position: relative;
+            bottom: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .contact-div{
+            margin: 20px;
+            text-align: left;
+        }
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Emergency Services</h1>
+            <nav>
+                <ul>
+                    <li><a href="#police"><i class="fas fa-shield-alt"></i> Police</a></li>
+                    <li><a href="#fire-department"><i class="fas fa-fire-extinguisher"></i> Fire Department</a></li>
+                    <li><a href="#ambulance"><i class="fas fa-ambulance"></i> Ambulance</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="content">
+            <section id="police">
+                <h2><i class="fas fa-shield-alt"></i> Police Services</h2>
+                <p><i class="fa fa-phone" aria-hidden="true"></i>: 100</p>
+                <p><i class="fa-solid fa-envelope"></i>: kolkatapoliceservice@gmail.com</p>
+                <p><i class="fa-solid fa-map-location"></i>: Kolkata, West Bengal, India</p>
+
+            </section>
+        
+            <section id="fire-department">
+                <h2><i class="fas fa-fire-extinguisher"></i> Fire Department</h2>
+                <p><i class="fa fa-phone" aria-hidden="true"></i>: 101</p>
+                <p><i class="fa-solid fa-envelope"></i>: kolkatafiredepartment@gmail.com</p>
+                <p><i class="fa-solid fa-map-location"></i>: Kolkata, West Bengal, India</p>
+
+            </section>
+        
+            <section id="ambulance">
+                <h2><i class="fas fa-ambulance"></i> Ambulance Services</h2>
+                <p><i class="fa fa-phone" aria-hidden="true"></i>: 108</p>
+                <p><i class="fa-solid fa-envelope"></i>: kolkataambulanceservice@gmail.com</p>
+                <p><i class="fa-solid fa-map-location"></i>: Kolkata, West Bengal, India</p>
+
+            </section>
+        </div>
+        <footer id="contact">
+            <div class="contact-div">
+                <h2>Get Help</h2>
+            <p style="color: #FFD700; ">Ask Questions</p>
+            <p style="color: #FFD700; ">Terms of Use</p>
+            
+            </div>
+            <div class="contact-div">
+                <h2><i class="fas fa-envelope"></i> Contact</h2>
+            <p><i class="fa-solid fa-envelope"></i>: <a href="mailto:supportemergencyservices@gmail.com" style="color: #FFD700; text-decoration: none;">supportemergencyservices@gmail.com</a></p>
+            <p><i class="fas fa-phone"></i> : <a href="tel:+918001234567" style="color: #FFD700; text-decoration: none;">+91 800 123 4567</a></p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

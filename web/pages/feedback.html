@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="..\style\feedback.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <form method="post" action="http://localhost:8080/WebApplicationMinor/FeedbackServlet">
+    <div class="feedback-form">
+        <div class="header">
+            <button class="close"><i class="fa-solid fa-less-than"></i></button>
+            
+        </div>
+        <div class="text">
+            <h2>Feedback</h2>
+        </div>
+        
+        <p>Your feedback helps us to improve.</p>
+        <p>Do you have any thougth you'd like to share..?</p>
+        <textarea id="message" name="message" placeholder="Message"></textarea>
+        <div class="login-container">
+            
+            <span>Enter Your Email Address</span>
+                    <input style="text-transform:lowercase" type="email" name="email" id="" placeholder="Enter Your Register Email" required>
+        </div>
+        
+        <button class="send-feedback">Send Feedback</button>
+        <button class="continue">Continue without sending feedback</button>
+    </div>
+  </form>
+    </body>
+</html>

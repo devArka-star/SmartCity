@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-compatible" content="IE=edge">
+        <meta name="viewport" content+"width=device-width,initial-scale=1.0">
+        <title>Sign Up</title>
+        <!--Link to css-->
+        <link rel="stylesheet" href="../style/signUP.css">
+        <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+        <!--Box Icons-->
+            <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+            
+            
+            
+    </head>
+       <!--Navbar-->
+        <header>
+            <div class="nav container">
+                <!--Logo-->
+                <a href="index.html" class="logo"><img src="..\images\SAVE_20240927_024610-removebg-preview.png"></i></a>
+               
+                    <!-- Log In Button -->
+                    <a href="..\Dynamic\login.jsp" class="btn">Log In</a>
+            </div>
+
+        </header>
+    <body>
+     
+        <!--sign up-->
+        <div class="img_ad">
+        <div class="login container">
+            <div class="login-container">
+                <h2>Welcome , Let's get started..!</h2>
+                <p>Thanks For Joining Us!</p>
+                <!--Log In Form-->
+                <form method="post" action="http://localhost:8080/WebApplicationMinor/SignupServlet" enctype="multipart/form-data">
+                    <div class="profile">
+                        <img src="..\images\profile.png" id="profile-pic">
+                    <label for="input-file">Upload Profile</label>
+                    <input type="file"  id="input-file" name="uprofile">
+                    </div>
+                     <div class="user-details">
+                            <!-- Input for Full Name -->
+                             <div class="input-box">
+                                  <span class="details">Full Name</span>
+                                  <input type="text" name="uname" placeholder="Enter your name" required>
+                             </div>
+          
+                               <!-- Input for Email -->
+                               <div class="input-box">
+                                   <span class="details">Email</span>
+                                   <input style="text-transform:lowercase" type="email" name="uemail" placeholder="Enter your email" required>
+                               </div>
+                               <!-- Input for Phone Number -->
+                               <div class="input-box">
+                                 <span class="details">Phone Number</span>
+                                 <input type="text" name="uphone" placeholder="Enter your number" required>
+                              </div>
+                              <!-- Input for Password -->
+                              <div class="input-box">
+                                 <span class="details">Password</span>
+                                 <input type="password" name="upass" placeholder="Enter your password" required>
+                              </div>
+                              <!-- Input for C Password -->
+                               <div class="input-box">
+                                 <span class="details">Confirm Password</span>
+                                 <input type="password" name="cupass" placeholder="Enter your Confirm password" required>
+                              </div>
+                              
+                                <div class="user-type">
+            <label for="role">Role:</label>
+              <select id="usertype" name="usertype" required>
+                     <option value="user">User</option>
+                   
+             </select>
+                    </div> 
+                          </div>
+                    
+        <div class="gender-details">
+          <!-- Radio buttons for gender selection -->
+          <input type="radio" value="male" name="ugender" id="dot-1">
+          <input type="radio" value="female"name="ugender" id="dot-2">
+          <input type="radio" value="prefer not to say"name="ugender" id="dot-3">
+          <span class="gender-title">Gender</span>
+          <div class="category">
+            <!-- Label for Male -->
+            <label for="dot-1">
+              <span class="dot one"></span>
+              <span class="gender">Male</span>
+            </label>
+            <!-- Label for Female -->
+            <label for="dot-2">
+              <span class="dot two"></span>
+              <span class="gender">Female</span>
+            </label>
+            <!-- Label for Prefer not to say -->
+            <label for="dot-3">
+              <span class="dot three"></span>
+              <span class="gender">Prefer not to say</span>
+            </label>
+          </div>
+        </div>
+                    
+          <input type="submit" value="Sign Up" class="buttom">
+            <a href="..\Dynamic\login.jsp">Already Have Account?</a>
+                </form>
+                <a href="..\Dynamic\login.jsp" class="btn">Log In</a>
+            </div>
+            
+        </div>
+        <!--log in image-->
+            <div class="login-image">
+                <img src="..\images\sign.jpg" alt="">
+            </div>
+        </div>
+    
+        <script>
+           let profilePic = document.getElementById("profile-pic");
+           let inputFile = document.getElementById("input-file");
+                    inputFile.onchange=(function() {
+                        profilePic.src = URL.createObjectURL(inputFile.files[0]);
+                    });
+        </script>
+        
+    </body>
+
+    <footer>
+        <footer class="footer">
+        <div class="container">
+         <div class="row">
+             <div class="footer-col">
+               <h4>Company</h4>
+               <ul>
+                <li><a href="#">home</a></li>
+                 <li><a href="#">about us</a></li>
+                 <li><a href="#">our Services</a></li>
+                 <li><a href="#">privacy policy</a></li>
+      
+               </ul>
+             </div>
+             <div class="footer-col">
+              <h4>Get help</h4>
+              <ul>
+                <li><a href="#">ask question</a></li>
+                <li><a href="#">terms of use</a></li>
+                <li><a href="#">Contact</a></li>
+      
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Gontact</h4>
+              <ul>
+                <li><a href="#">+123-456-7896</a></li>
+                <li><a href="#">+111-321-7866</a></li>
+                <li><a href="#">smartcityofficial@info</a></li>
+                <li><a href="#">kolkata,sec-v,india-wb-700105</a></li>
+      
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Follow us </h4>
+              <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+      
+              </div>
+              
+                
+      
+            
+            </div>
+            </div>
+         </div>
+        
+      </footer>
+        </footer>
+   
+</html>
